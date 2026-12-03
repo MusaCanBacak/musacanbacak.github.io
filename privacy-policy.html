@@ -180,7 +180,7 @@
                 <li>Uygulama yalnızca yaklaşık konumunuzu ister. Konumunuz il ve ilçenizi bulmak ve kıble yönünü hesaplamak için kullanılır; koordinatlarınız bize gönderilmez, yalnızca telefonunuzda saklanır.</li>
                 <li>Uygulama Google'ın sağladığı reklamları gösterir. Reklam kimliğiniz yalnızca açık rıza verirseniz kullanılır; vermezseniz reklamlar kişiselleştirilmeden ve reklam kimliğiniz kullanılmadan gösterilir.</li>
                 <li>Verilerinizi satmayız.</li>
-                <li>0.0.46 sürümüne kadar isteğe bağlı bir hesap ve bulut yedeği vardı. Bu özellik kaldırıldı; buluttaki veriler siliniyor (bkz. <a href="#hesap-silme">Bölüm 8</a>).</li>
+                <li>0.0.46 sürümüne kadar isteğe bağlı bir hesap ve bulut yedeği vardı. Bu özellik kaldırıldı ve buluttaki veriler silindi (bkz. <a href="#hesap-silme">Bölüm 8</a>).</li>
             </ul>
 
             <h2>2. İşlenen Veriler</h2>
@@ -247,21 +247,22 @@
                 <li><strong>Namaz vakti verisi</strong> — Diyanet İşleri Başkanlığı vakitleri <em>ezanvakti.emushaf.net</em> üzerinden alınır ve bu sunucuya yalnızca seçtiğiniz ilçenin kimlik numarası gönderilir. Sunucuya ulaşılamazsa yedek olarak <em>api.aladhan.com</em> kullanılır ve yalnızca il adı gönderilir.</li>
             </ul>
             <p>Bu hizmetler, bağlantının doğası gereği IP adresinizi görebilir.</p>
-            <p><strong>Yurt dışına aktarım:</strong> 0.0.46 sürümünden itibaren uygulama kişisel verilerinizi yurt dışındaki bir sunucuda saklamaz; eski hesapların verileri <a href="#hesap-silme">Bölüm 8</a>'de anlatıldığı gibi silinir. Remote Config, AdMob ve Google Play hizmetlerini Google LLC (ABD) ve bağlı şirketleri sağlar; bu hizmetlerin işlediği veriler Google'ın Türkiye dışındaki, başta ABD'deki veri merkezlerine gider. Reklam kimliğiniz yalnızca ilk açılışta verdiğiniz açık rızayla, kişiselleştirilmiş reklam için Google'a aktarılır. Rıza vermezseniz reklam, uygulama ayarları ve satın alma doğrulaması için Google'a yalnızca hizmetin teknik olarak sunulmasına yetecek sınırlı veriler (IP adresi, temel cihaz bilgisi, kurulum kimliği) iletilir.</p>
+            <p><strong>Yurt dışına aktarım:</strong> 0.0.46 sürümünden itibaren uygulama kişisel verilerinizi yurt dışındaki bir sunucuda saklamaz; eski hesapların buluttaki verileri silindi (<a href="#hesap-silme">Bölüm 8</a>). Remote Config, AdMob ve Google Play hizmetlerini Google LLC (ABD) ve bağlı şirketleri sağlar; bu hizmetlerin işlediği veriler Google'ın Türkiye dışındaki, başta ABD'deki veri merkezlerine gider. Reklam kimliğiniz yalnızca ilk açılışta verdiğiniz açık rızayla, kişiselleştirilmiş reklam için Google'a aktarılır. Rıza vermezseniz reklam, uygulama ayarları ve satın alma doğrulaması için Google'a yalnızca hizmetin teknik olarak sunulmasına yetecek sınırlı veriler (IP adresi, temel cihaz bilgisi, kurulum kimliği) iletilir.</p>
             <p>İlgili politikalar: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> &middot; <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Gizlilik ve Güvenlik</a> &middot; <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google'ın iş ortağı uygulamalarındaki veri kullanımı</a></p>
 
             <h2>7. Saklama Süresi</h2>
             <ul>
                 <li>Telefonunuzdaki veriler (kıble için saklanan son konum dahil), uygulamayı kaldırana veya uygulama verilerini temizleyene kadar kalır. Android'in otomatik yedeklemesi açıksa uygulama ayarları Google hesabınızdaki cihaz yedeğine de alınabilir; bu yedeği Google yönetir.</li>
-                <li>Eski sürümlerde açılmış hesapların buluttaki verileri <a href="#hesap-silme">Bölüm 8</a>'de anlatıldığı gibi silinir.</li>
+                <li>Eski sürümlerde açılmış hesapların buluttaki verileri 3 Aralık 2026'da silindi (<a href="#hesap-silme">Bölüm 8</a>).</li>
             </ul>
 
             <h2 id="hesap-silme">8. Kaldırılan Hesap Özelliği ve Veri Silme</h2>
             <p>0.0.46 sürümüyle hesap ve bulut yedeği kaldırıldı: kişisel verilerinizin yurt dışındaki sunucularda saklanmaması için bu özellikten vazgeçtik. Uygulamada artık giriş yapılmaz ve hesap açılamaz.</p>
             <ul>
                 <li>Ayarlarınız ve hatırlatıcılarınız telefonunuzda durmaya devam eder; güncellemeyle hiçbir şey kaybolmaz.</li>
-                <li><strong>Daha önce hesap açtıysanız</strong> buluttaki kaydınız (adınız, e-posta adresiniz, il ve ilçeniz, dil tercihiniz, rıza kayıtlarınız ve yedeklediyseniz ayarlarınız ile hatırlatıcılarınız) ve Firebase hesabınız, 0.0.46 sürümünün yayımlandığı 17 Kasım 2026'yı izleyen en geç 30 gün içinde toplu olarak silinir. Bunun için bir şey yapmanız gerekmez.</li>
-                <li><strong>Verilerinizin daha önce silinmesini isterseniz</strong> hesabınıza kayıtlı e-posta adresinden <a href="mailto:destekramazancebimde@gmail.com">destekramazancebimde@gmail.com</a> adresine “Hesap silme talebi” konulu bir e-posta gönderin; talebiniz en geç 30 gün içinde sonuçlandırılır ve size bilgi verilir. Uygulamanın eski bir sürümünü kullanıyorsanız <span class="path">Ayarlar → Hesabı Sil</span> yolunu da kullanabilirsiniz.</li>
+                <li><strong>Daha önce hesap açtıysanız</strong> buluttaki kaydınız (adınız, e-posta adresiniz, il ve ilçeniz, dil tercihiniz, rıza kayıtlarınız ve yedeklediyseniz ayarlarınız ile hatırlatıcılarınız) ve Firebase hesabınız 3 Aralık 2026'da toplu olarak silindi; giriş de kapatıldı. Bunun için bir şey yapmanız gerekmez. Google'ın açıkladığına göre silinen kayıtlar yedek sistemlerinden de en geç 180 gün içinde kaldırılır.</li>
+                <li><strong>Uygulamanın eski bir sürümünü kullanıyorsanız</strong> giriş artık çalışmaz ve uygulama sizden güncelleme ister. Güncellediğinizde ayarlarınız ve hatırlatıcılarınız telefonunuzda durur.</li>
+                <li>Silinen verilerle ilgili sorunuz olursa <a href="mailto:destekramazancebimde@gmail.com">destekramazancebimde@gmail.com</a> adresine yazabilirsiniz.</li>
             </ul>
             <h3>Telefonunuzdaki veriler</h3>
             <p>Uygulamayı kaldırarak ya da <span class="path">Android Ayarlar → Uygulamalar → Ramazan Cebimde → Depolama → Verileri temizle</span> yoluyla silebilirsiniz. Reklam kimliğinizi Android ayarlarından sıfırlayabilir veya silebilirsiniz. Satın alma kayıtlarınız Google Play tarafından, Google'ın politikalarına göre tutulur.</p>
@@ -273,7 +274,6 @@
             <ul>
                 <li>Uygulama ile sunucular arasındaki tüm iletişim TLS (HTTPS) ile şifrelenir.</li>
                 <li>Ayarlarınız ve hatırlatıcılarınız yalnızca telefonunuzda saklanır.</li>
-                <li>Eski hesapların buluttaki verileri, silinene kadar Firebase kimlik doğrulaması ve güvenlik kurallarıyla korunur; her kullanıcı yalnızca kendi kaydına erişebilir.</li>
             </ul>
 
             <h2>11. Çocukların Gizliliği</h2>
@@ -304,7 +304,7 @@
                 <li>The app asks only for your approximate location. Your location is used to find your province and district and to calculate the qibla direction; your coordinates are not sent to us and are stored only on your phone.</li>
                 <li>The app shows ads provided by Google. Your advertising ID is used only if you give explicit consent; otherwise ads are shown without personalization and without using your advertising ID.</li>
                 <li>We do not sell your data.</li>
-                <li>Until version 0.0.46 there was an optional account with cloud backup. This feature has been removed and the data in the cloud is being deleted (see <a href="#account-deletion">Section 8</a>).</li>
+                <li>Until version 0.0.46 there was an optional account with cloud backup. This feature has been removed and the data in the cloud has been deleted (see <a href="#account-deletion">Section 8</a>).</li>
             </ul>
 
             <h2>2. Data We Process</h2>
@@ -371,21 +371,22 @@
                 <li><strong>Prayer time data</strong> — the Presidency of Religious Affairs (Diyanet) times are fetched from <em>ezanvakti.emushaf.net</em>, and only the ID number of your selected district is sent to it. If that server cannot be reached, <em>api.aladhan.com</em> is used as a fallback and only the province name is sent.</li>
             </ul>
             <p>By the nature of a network connection, these services can see your IP address.</p>
-            <p><strong>Transfers abroad:</strong> From version 0.0.46 on, the app does not store your personal data on any server abroad; data of old accounts is deleted as described in <a href="#account-deletion">Section 8</a>. Remote Config, AdMob and Google Play are provided by Google LLC (USA) and its affiliates; the data these services process goes to Google's data centers outside Türkiye, mainly in the USA. Your advertising ID is transferred to Google for personalized ads only with the explicit consent you give at first launch. If you do not consent, only the limited data needed to technically provide the service (IP address, basic device information, installation ID) is sent to Google for ads, app settings and purchase verification.</p>
+            <p><strong>Transfers abroad:</strong> From version 0.0.46 on, the app does not store your personal data on any server abroad; cloud data of old accounts has been deleted (<a href="#account-deletion">Section 8</a>). Remote Config, AdMob and Google Play are provided by Google LLC (USA) and its affiliates; the data these services process goes to Google's data centers outside Türkiye, mainly in the USA. Your advertising ID is transferred to Google for personalized ads only with the explicit consent you give at first launch. If you do not consent, only the limited data needed to technically provide the service (IP address, basic device information, installation ID) is sent to Google for ads, app settings and purchase verification.</p>
             <p>Related policies: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> &middot; <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a> &middot; <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data from partner apps</a></p>
 
             <h2>7. Retention</h2>
             <ul>
                 <li>Data on your phone (including the last location kept for the qibla) stays until you uninstall the app or clear its data. If Android's automatic backup is on, the app's settings may also be included in your device backup in your Google account; that backup is managed by Google.</li>
-                <li>Cloud data of accounts created in older versions is deleted as described in <a href="#account-deletion">Section 8</a>.</li>
+                <li>Cloud data of accounts created in older versions was deleted on December 3, 2026 (<a href="#account-deletion">Section 8</a>).</li>
             </ul>
 
             <h2 id="account-deletion">8. The Removed Account Feature and Data Deletion</h2>
             <p>With version 0.0.46 the account and cloud backup were removed: we gave up this feature so that your personal data is not stored on servers abroad. You can no longer sign in or create an account in the app.</p>
             <ul>
                 <li>Your settings and reminders stay on your phone; nothing is lost with the update.</li>
-                <li><strong>If you created an account earlier</strong>, your record in the cloud (your name, email address, province and district, language, consent records and, if you backed them up, your settings and reminders) and your Firebase account are deleted in bulk within 30 days at the latest after November 17, 2026, the day version 0.0.46 was published. You do not need to do anything.</li>
-                <li><strong>If you want your data deleted sooner</strong>, send an email with the subject “Account deletion request” to <a href="mailto:destekramazancebimde@gmail.com">destekramazancebimde@gmail.com</a> from the email address registered to your account; your request will be completed within 30 days at the latest and you will be notified. If you are using an older version of the app, you can also use <span class="path">Settings → Delete Account</span>.</li>
+                <li><strong>If you created an account earlier</strong>, your record in the cloud (your name, email address, province and district, language, consent records and, if you backed them up, your settings and reminders) and your Firebase account were deleted in bulk on December 3, 2026; sign-in was closed as well. You do not need to do anything. According to Google, deleted records are also removed from its backup systems within 180 days at the latest.</li>
+                <li><strong>If you are using an older version of the app</strong>, sign-in no longer works and the app asks you to update. When you update, your settings and reminders stay on your phone.</li>
+                <li>If you have a question about the deleted data, write to <a href="mailto:destekramazancebimde@gmail.com">destekramazancebimde@gmail.com</a>.</li>
             </ul>
             <h3>Data on your phone</h3>
             <p>You can delete it by uninstalling the app or via <span class="path">Android Settings → Apps → Ramazan Cebimde → Storage → Clear data</span>. You can reset or delete your advertising ID in Android settings. Your purchase records are kept by Google Play under Google's policies.</p>
@@ -397,7 +398,6 @@
             <ul>
                 <li>All communication between the app and servers is encrypted with TLS (HTTPS).</li>
                 <li>Your settings and reminders are stored only on your phone.</li>
-                <li>Until it is deleted, cloud data of old accounts is protected by Firebase authentication and security rules; each user can access only their own record.</li>
             </ul>
 
             <h2>11. Children's Privacy</h2>
